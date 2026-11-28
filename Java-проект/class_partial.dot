@@ -1,0 +1,9 @@
+digraph C {
+ graph [rankdir=TB, bgcolor="white", pad=0.2];
+ node [shape=record, style=filled, fontname="DejaVu Sans", fontsize=10, color="#2F5597", fillcolor="#F7FBFF"];
+ app [label="{OrderCalculator|- VAT_RATE: double = 20.0\l- FREE_THRESHOLD: double = 35.0\l- PROCESSING_FEE: double = 5.0\l|+ main(String[]): void\l+ isValid(int,double,double): boolean\l+ calculateBase(int,double): double\l+ applyDiscount(double,double): double\l+ calculateVat(double,double): double\l+ processingFee(double): double\l+ calculateTotal(int,double,double,double): double\l}"];
+ check [label="{SelfCheck|+ main(String[]): void\l}"];
+ boundary [label="{BoundaryCheck|- count: int\l|+ main(String[]): void\l- check(boolean,String): void\l}"];
+ check -> app [style=dashed,label="tests"];
+ boundary -> app [style=dashed,label="tests"];
+}
